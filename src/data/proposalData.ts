@@ -1,10 +1,12 @@
+const BASE = import.meta.env.BASE_URL;
+
 export const MEDIA_ASSETS = {
-  hyundaiLogo: '/assets/hyundai-highway-white.png',
-  hyundaiLogoNavy: '/assets/hyundai-highway-navy.png',
-  rexLogo: '/assets/rex-media-ivory.png',
-  rexLogoDark: '/assets/rex-media-dark.png',
-  sonataCutout: '/assets/sonata-n-line-cutout.png',
-  sonataWheelRim: '/assets/sonata-wheel-rim.png',
+  hyundaiLogo: `${BASE}assets/hyundai-highway-white.png`,
+  hyundaiLogoNavy: `${BASE}assets/hyundai-highway-navy.png`,
+  rexLogo: `${BASE}assets/rex-media-ivory.png`,
+  rexLogoDark: `${BASE}assets/rex-media-dark.png`,
+  sonataCutout: `${BASE}assets/sonata-n-line-cutout.png`,
+  sonataWheelRim: `${BASE}assets/sonata-wheel-rim.png`,
 } as const;
 
 export const AGENCY_INFO = {

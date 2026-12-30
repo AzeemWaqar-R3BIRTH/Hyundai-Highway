@@ -1,0 +1,318 @@
+@import "tailwindcss";
+
+:root {
+  --hyundai-navy: #002C5F;
+  --hyundai-navy-deep: #001B3A;
+  --hyundai-abyss: #040C17;
+  --hyundai-surface-dark: #0A1829;
+  --hyundai-active: #00AAD2;
+  --hyundai-ice: #E6F4F9;
+  --hyundai-sand: #E4DCD3;
+  --showroom-white: #FFFFFF;
+  --showroom-canvas: #F4F6F9;
+  --showroom-panel: #EAEEF3;
+  --steel-border: #D5DEE8;
+  --slate-body: #3A4B5E;
+  --slate-muted: #5A6B7D;
+  --rex-teal: #0A3B38;
+  --font-display: "Archivo", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--hyundai-active);
+    outline-offset: 2px;
+  }
+}
+
+/* Cinematic compositor-only animations */
+@keyframes drl-sweep {
+  0% {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes beam-breathe {
+  0%, 100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes horizon-drift {
+  0% {
+    transform: translateX(-8%);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translateX(8%);
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateX(-8%);
+    opacity: 0.25;
+  }
+}
+
+@keyframes fade-up-soft {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sonata-drl-draw {
+  0% {
+    stroke-dashoffset: 460;
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+@keyframes sonata-headlight-pulse {
+  0% {
+    opacity: 0;
+  }
+  22% {
+    opacity: 0.9;
+  }
+  34% {
+    opacity: 0.35;
+  }
+  58% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.96;
+  }
+}
+
+/* Smooth organic LED flicker (velvety sine-like brightness rhythm, no harsh strobe) */
+@keyframes sonata-drl-flicker {
+  0%, 100% {
+    opacity: 0.96;
+  }
+  18% {
+    opacity: 0.78;
+  }
+  24% {
+    opacity: 0.98;
+  }
+  44% {
+    opacity: 0.72;
+  }
+  56% {
+    opacity: 0.95;
+  }
+  72% {
+    opacity: 0.68;
+  }
+  81% {
+    opacity: 0.92;
+  }
+  91% {
+    opacity: 0.82;
+  }
+}
+
+@keyframes sonata-lamp-flicker {
+  0%, 100% {
+    opacity: 0.98;
+  }
+  14% {
+    opacity: 0.64;
+  }
+  22% {
+    opacity: 0.94;
+  }
+  38% {
+    opacity: 0.74;
+  }
+  49% {
+    opacity: 1;
+  }
+  67% {
+    opacity: 0.58;
+  }
+  75% {
+    opacity: 0.9;
+  }
+  88% {
+    opacity: 0.72;
+  }
+}
+
+@keyframes sonata-beam-flicker {
+  0%, 100% {
+    opacity: 0.95;
+  }
+  16% {
+    opacity: 0.6;
+  }
+  24% {
+    opacity: 0.88;
+  }
+  42% {
+    opacity: 0.68;
+  }
+  52% {
+    opacity: 1;
+  }
+  69% {
+    opacity: 0.55;
+  }
+  77% {
+    opacity: 0.86;
+  }
+  89% {
+    opacity: 0.66;
+  }
+}
+
+.animate-drl-sweep {
+  transform-origin: center;
+  animation: drl-sweep 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-sonata-drl {
+  stroke-dasharray: 460;
+  stroke-dashoffset: 460;
+  animation: sonata-drl-draw 1.05s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-sonata-drl-flicker {
+  animation: sonata-drl-flicker 3.6s ease-in-out infinite;
+}
+
+.animate-sonata-headlight {
+  animation: sonata-headlight-pulse 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-sonata-lamp-flicker {
+  animation: sonata-lamp-flicker 3.1s ease-in-out infinite;
+}
+
+.animate-sonata-beam-flicker {
+  animation: sonata-beam-flicker 3.1s ease-in-out infinite;
+}
+
+.animate-beam-breathe {
+  animation: beam-breathe 3.6s ease-in-out infinite;
+}
+
+.animate-slide-enter {
+  animation: slide-enter 0.42s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-horizon-drift {
+  animation: horizon-drift 9s ease-in-out infinite;
+}
+
+.animate-fade-up {
+  animation: fade-up-soft 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-drl-sweep,
+  .animate-sonata-drl,
+  .animate-sonata-drl-flicker,
+  .animate-sonata-headlight,
+  .animate-sonata-lamp-flicker,
+  .animate-sonata-beam-flicker,
+  .animate-beam-breathe,
+  .animate-slide-enter,
+  .animate-horizon-drift,
+  .animate-fade-up {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+}
+
+/* Crisp Print / PDF Export Layout */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 10mm;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-stack {
+    display: block !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .print-section {
+    break-inside: avoid;
+    page-break-after: always;
+    min-height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+}

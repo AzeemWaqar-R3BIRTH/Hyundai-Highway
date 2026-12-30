@@ -42,7 +42,7 @@ export function Section01Cover({ onJumpToScope }: CoverProps) {
             <RexLogoLockup size="md" variant="dark" />
           </div>
 
-          <p className="font-mono-num text-xs tracking-[0.14em] text-[#7FD3E8]">
+          <p className="font-mono-num text-xs tracking-[0.14em] text-[#7FD3E8] print:text-[10px] print:tracking-[0.1em] print:whitespace-nowrap">
             <span>01. Executive Digital Growth Proposal</span>
             <span className="hidden sm:inline"> · Hyundai Highway × Rex Media</span>
           </p>
@@ -56,7 +56,7 @@ export function Section01Cover({ onJumpToScope }: CoverProps) {
             cinematography, disciplined brand storytelling, and full-funnel performance marketing.
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center gap-4">
+          <div className="no-print mt-8 flex flex-wrap items-center gap-4">
             <button
               type="button"
               onClick={onJumpToScope}
@@ -155,6 +155,8 @@ export function Section02Understanding() {
   return (
     <section
       id="understanding"
+      data-print-page="02 / 15"
+      data-print-theme="light"
       className="print-section w-full scroll-mt-16 bg-white text-[#0B1E33]"
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 py-14 sm:px-10 lg:px-12 lg:py-20">
@@ -163,12 +165,12 @@ export function Section02Understanding() {
             <p className="font-mono-num text-xs font-medium text-[#002C5F]">
               02. Understanding Hyundai Highway
             </p>
-            <h2 className="mt-3 font-display text-[clamp(2rem,3.6vw,3.15rem)] font-semibold leading-[1.1] tracking-[-0.02em] text-[#002C5F]">
+            <h2 className="mt-3 font-display text-[clamp(2rem,3.6vw,3.15rem)] font-semibold leading-[1.1] tracking-[-0.02em] text-[#002C5F] print:mt-1.5 print:text-[2.2rem]">
               Three distinct business verticals. One dealership ecosystem.
             </h2>
           </div>
           <div className="lg:col-span-5">
-            <p className="text-sm leading-relaxed text-[#4A5D72] sm:text-base">
+            <p className="text-sm leading-relaxed text-[#4A5D72] sm:text-base print:text-xs">
               As an authorized Hyundai Mega 3S dealership, Hyundai Highway serves buyers at every
               stage of ownership. Each vertical requires a separate audience strategy, creative
               format, and advertising funnel—never one generic message.
@@ -177,7 +179,7 @@ export function Section02Understanding() {
         </div>
 
         {/* Dealership Fact Line (unboxed metadata) */}
-        <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 border-y border-[#D5DEE8] py-4 text-xs text-[#3A4B5E]">
+        <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 border-y border-[#D5DEE8] py-4 text-xs text-[#3A4B5E] print:mt-4 print:py-2.5">
           <span className="inline-flex items-center gap-1.5 font-medium text-[#002C5F]">
             <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
             {CLIENT_INFO.location}
@@ -203,7 +205,7 @@ export function Section02Understanding() {
         </div>
 
         {/* Interactive 3-Pillar Explorer */}
-        <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch">
+        <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch print:mt-5 print:gap-5">
           <div className="flex flex-col divide-y divide-[#D5DEE8] border-y border-[#D5DEE8] lg:col-span-5">
             {pillars.map((pillar) => {
               const Icon = pillar.icon;
@@ -213,7 +215,7 @@ export function Section02Understanding() {
                   key={pillar.id}
                   type="button"
                   onClick={() => setActivePillar(pillar.id)}
-                  className={`flex flex-1 items-start gap-4 px-5 py-6 text-left transition-colors ${
+                  className={`flex flex-1 items-start gap-4 px-5 py-6 text-left transition-colors print:px-4 print:py-4 ${
                     active ? 'bg-[#002C5F] text-white' : 'bg-white text-[#0B1E33] hover:bg-[#F4F6F9]'
                   }`}
                 >
@@ -247,35 +249,35 @@ export function Section02Understanding() {
             })}
           </div>
 
-          <div className="flex flex-col justify-between bg-[#F4F6F9] p-7 sm:p-10 lg:col-span-7 border border-[#D5DEE8]">
+          <div className="flex flex-col justify-between bg-[#F4F6F9] p-7 sm:p-10 lg:col-span-7 border border-[#D5DEE8] print:p-6">
             <div>
               <p className="font-mono-num text-xs text-[#002C5F]">
                 Vertical {current.index} · Strategic Focus
               </p>
-              <h3 className="mt-2 font-display text-2xl font-semibold text-[#002C5F] sm:text-3xl">
+              <h3 className="mt-2 font-display text-2xl font-semibold text-[#002C5F] sm:text-3xl print:text-2xl">
                 {current.title}
               </h3>
-              <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#3A4B5E]">
+              <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#3A4B5E] print:mt-3 print:text-sm">
                 {current.detail}
               </p>
 
-              <dl className="mt-8 grid grid-cols-1 gap-6 border-t border-[#D5DEE8] pt-6 sm:grid-cols-2">
+              <dl className="mt-8 grid grid-cols-1 gap-6 border-t border-[#D5DEE8] pt-6 sm:grid-cols-2 print:mt-5 print:gap-4 print:pt-4">
                 <div>
                   <dt className="text-xs font-semibold text-[#002C5F]">Content Direction</dt>
-                  <dd className="mt-1.5 text-sm leading-relaxed text-[#4A5D72]">
+                  <dd className="mt-1.5 text-sm leading-relaxed text-[#4A5D72] print:text-xs">
                     {current.contentFocus}
                   </dd>
                 </div>
                 <div>
                   <dt className="text-xs font-semibold text-[#002C5F]">Primary Funnel Outcome</dt>
-                  <dd className="mt-1.5 text-sm leading-relaxed text-[#4A5D72]">
+                  <dd className="mt-1.5 text-sm leading-relaxed text-[#4A5D72] print:text-xs">
                     {current.funnelGoal}
                   </dd>
                 </div>
               </dl>
             </div>
 
-            <div className="mt-8 border-t border-[#D5DEE8] pt-5">
+            <div className="mt-8 border-t border-[#D5DEE8] pt-5 print:mt-5 print:pt-3">
               <p className="text-xs font-medium text-[#5A6B7D]">
                 Official Lineup Referenced:{' '}
                 <span className="text-[#0B1E33]">
@@ -295,6 +297,8 @@ export function Section03Audit() {
   return (
     <section
       id="audit"
+      data-print-page="03 / 15"
+      data-print-theme="light"
       className="print-section w-full scroll-mt-16 bg-[#F4F6F9] text-[#0B1E33]"
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 py-14 sm:px-10 lg:px-12 lg:py-20">
@@ -302,52 +306,52 @@ export function Section03Audit() {
           <p className="font-mono-num text-xs font-medium text-[#002C5F]">
             03. Existing Digital Presence
           </p>
-          <h2 className="mt-3 font-display text-[clamp(2rem,3.6vw,3.15rem)] font-semibold leading-[1.1] tracking-[-0.02em] text-[#002C5F]">
+          <h2 className="mt-3 font-display text-[clamp(2rem,3.6vw,3.15rem)] font-semibold leading-[1.1] tracking-[-0.02em] text-[#002C5F] print:mt-1.5 print:text-[2.1rem]">
             A solid publishing foundation ready for strategic elevation.
           </h2>
         </div>
 
         {/* Respectful executive thesis */}
-        <blockquote className="mt-8 max-w-4xl border-y border-[#CBD5E1] py-7 font-display text-xl font-medium leading-snug text-[#0B1E33] sm:text-2xl">
+        <blockquote className="mt-8 max-w-4xl border-y border-[#CBD5E1] py-7 font-display text-xl font-medium leading-snug text-[#0B1E33] sm:text-2xl print:mt-4 print:py-4 print:text-lg">
           &ldquo;Hyundai Highway has already established a consistent social media presence. Our
           opportunity is to take this foundation forward through a more structured, premium and
           performance-driven digital strategy.&rdquo;
         </blockquote>
 
         {/* Verified preliminary observations (NO fake follower/engagement numbers) */}
-        <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3">
-          <div className="bg-white p-7 border border-[#D5DEE8]">
-            <p className="font-mono-num text-4xl font-semibold tracking-tight text-[#002C5F]">
+        <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3 print:mt-5 print:gap-5">
+          <div className="bg-white p-7 border border-[#D5DEE8] print:p-5">
+            <p className="font-mono-num text-4xl font-semibold tracking-tight text-[#002C5F] print:text-3xl">
               ~778
             </p>
             <h3 className="mt-2 font-display text-base font-semibold text-[#0B1E33]">
               Published Instagram Posts
             </h3>
-            <p className="mt-2 text-sm leading-relaxed text-[#4A5D72]">
+            <p className="mt-2 text-sm leading-relaxed text-[#4A5D72] print:text-xs">
               Preliminary count indicating an active history of dealership updates, model highlights,
               and promotional communications on @hyundai.highway.
             </p>
           </div>
 
-          <div className="bg-white p-7 border border-[#D5DEE8]">
-            <p className="font-mono-num text-4xl font-semibold tracking-tight text-[#002C5F]">
+          <div className="bg-white p-7 border border-[#D5DEE8] print:p-5">
+            <p className="font-mono-num text-4xl font-semibold tracking-tight text-[#002C5F] print:text-3xl">
               ~2 Yrs
             </p>
             <h3 className="mt-2 font-display text-base font-semibold text-[#0B1E33]">
               Active Presence Window
             </h3>
-            <p className="mt-2 text-sm leading-relaxed text-[#4A5D72]">
+            <p className="mt-2 text-sm leading-relaxed text-[#4A5D72] print:text-xs">
               Two years of accumulated brand visibility provides organic history worth protecting
               while introducing higher production discipline.
             </p>
           </div>
 
-          <div className="bg-[#002C5F] p-7 text-white">
+          <div className="bg-[#002C5F] p-7 text-white print:p-5">
             <p className="font-mono-num text-xs text-[#7FD3E8]">Primary Strategic Gap</p>
-            <h3 className="mt-2 font-display text-xl font-semibold leading-snug">
+            <h3 className="mt-2 font-display text-xl font-semibold leading-snug print:text-lg">
               Publishing Content vs. Building a Recognizable Brand
             </h3>
-            <p className="mt-3 text-sm leading-relaxed text-white/80">
+            <p className="mt-3 text-sm leading-relaxed text-white/80 print:mt-2 print:text-xs">
               Regular posting keeps a feed alive. Consistent automotive cinematography, creative
               hooks, and structured ad funnels turn that feed into a commercial growth engine.
             </p>
@@ -355,22 +359,22 @@ export function Section03Audit() {
         </div>
 
         {/* Preliminary observation breakdown */}
-        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
-          <div className="border-t border-[#CBD5E1] pt-5">
+        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 print:mt-5 print:gap-5">
+          <div className="border-t border-[#CBD5E1] pt-5 print:pt-3">
             <h3 className="font-display text-sm font-semibold text-[#002C5F]">
               Observed Strengths Worth Protecting
             </h3>
-            <ul className="mt-3 space-y-2 text-sm text-[#3A4B5E]">
+            <ul className="mt-3 space-y-2 text-sm text-[#3A4B5E] print:mt-2 print:space-y-1 print:text-xs">
               <li>· Established organic content archive and active posting discipline.</li>
               <li>· Recognized Hyundai authorized 3S dealership identity and M-9 location.</li>
               <li>· Existing promotional momentum across showroom updates and vehicle lineup.</li>
             </ul>
           </div>
-          <div className="border-t border-[#CBD5E1] pt-5">
+          <div className="border-t border-[#CBD5E1] pt-5 print:pt-3">
             <h3 className="font-display text-sm font-semibold text-[#002C5F]">
               Opportunities Identified for Improvement
             </h3>
-            <ul className="mt-3 space-y-2 text-sm text-[#3A4B5E]">
+            <ul className="mt-3 space-y-2 text-sm text-[#3A4B5E] print:mt-2 print:space-y-1 print:text-xs">
               <li>· Elevate video production standards, camera lighting, and color consistency.</li>
               <li>· Transition from ad-hoc uploads into planned storytelling pillars.</li>
               <li>· Connect organic Reels directly to paid Meta conversion funnels.</li>
@@ -378,7 +382,7 @@ export function Section03Audit() {
           </div>
         </div>
 
-        <p className="mt-8 text-xs text-[#5A6B7D]">
+        <p className="mt-8 text-xs text-[#5A6B7D] print:mt-4 print:text-[11px]">
           Note: The figures above are preliminary observations provided for proposal framing—not
           independently verified analytics. Baseline follower counts, reach, and engagement metrics
           will be captured directly from Meta Business Suite during Phase 1 onboarding.
@@ -395,19 +399,21 @@ export function Section04Opportunity() {
   return (
     <section
       id="opportunity"
+      data-print-page="04 / 15"
+      data-print-theme="dark"
       className="print-section w-full scroll-mt-16 bg-[#040C17] text-white"
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 py-14 sm:px-10 lg:px-12 lg:py-20">
-        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end print:gap-3">
           <div className="max-w-2xl">
             <p className="font-mono-num text-xs text-[#7FD3E8]">04. The Opportunity</p>
-            <h2 className="mt-3 font-display text-[clamp(2rem,3.6vw,3.15rem)] font-semibold leading-[1.1] tracking-[-0.02em] text-white">
+            <h2 className="mt-3 font-display text-[clamp(2rem,3.6vw,3.15rem)] font-semibold leading-[1.1] tracking-[-0.02em] text-white print:mt-1.5 print:text-[2.1rem]">
               From routine uploads to an automotive brand system.
             </h2>
           </div>
 
           <div
-            className="inline-flex max-w-full overflow-x-auto self-start bg-white/8 p-1 border border-white/12"
+            className="no-print inline-flex max-w-full overflow-x-auto self-start bg-white/8 p-1 border border-white/12"
             role="group"
             aria-label="Comparison view filter"
           >
@@ -433,19 +439,19 @@ export function Section04Opportunity() {
         </div>
 
         {/* Clean Before vs After Transformation Table */}
-        <div className="mt-10 divide-y divide-white/12 border-y border-white/12">
+        <div className="mt-10 divide-y divide-white/12 border-y border-white/12 print:mt-4">
           {TRANSFORMATION_ROWS.map((row) => (
             <div
               key={row.dimension}
-              className={`grid grid-cols-1 gap-4 py-6 lg:items-start ${
+              className={`grid grid-cols-1 gap-4 py-6 lg:items-start print:py-2.5 ${
                 focus === 'both' ? 'lg:grid-cols-12 lg:gap-8' : 'lg:grid-cols-12 lg:gap-8'
               }`}
             >
               <div className="lg:col-span-3">
-                <h3 className="font-display text-base font-semibold text-white">
+                <h3 className="font-display text-base font-semibold text-white print:text-sm">
                   {row.dimension}
                 </h3>
-                <p className="mt-1 text-xs leading-relaxed text-[#7FD3E8]">
+                <p className="mt-1 text-xs leading-relaxed text-[#7FD3E8] print:text-[11px]">
                   {row.businessImpact}
                 </p>
               </div>
@@ -453,14 +459,14 @@ export function Section04Opportunity() {
               {(focus === 'both' || focus === 'from') && (
                 <div className={focus === 'both' ? 'lg:col-span-4' : 'lg:col-span-9'}>
                   <span className="font-mono-num text-[11px] text-white/45">FROM</span>
-                  <p className="mt-1 text-sm leading-relaxed text-white/62">{row.from}</p>
+                  <p className="mt-1 text-sm leading-relaxed text-white/62 print:text-xs">{row.from}</p>
                 </div>
               )}
 
               {(focus === 'both' || focus === 'to') && (
                 <div className={focus === 'both' ? 'lg:col-span-5' : 'lg:col-span-9'}>
                   <span className="font-mono-num text-[11px] text-[#00AAD2]">TO</span>
-                  <p className="mt-1 text-sm font-medium leading-relaxed text-white">
+                  <p className="mt-1 text-sm font-medium leading-relaxed text-white print:text-xs">
                     {row.to}
                   </p>
                 </div>
@@ -469,7 +475,7 @@ export function Section04Opportunity() {
           ))}
         </div>
 
-        <p className="mt-6 text-xs text-white/50">
+        <p className="mt-6 text-xs text-white/50 print:mt-3 print:text-[11px]">
           Transformation matrix reflects qualitative strategic direction; historical performance
           metrics are intentionally omitted pending official analytics access.
         </p>
@@ -511,29 +517,31 @@ export function Section05Vision() {
   return (
     <section
       id="vision"
+      data-print-page="05 / 15"
+      data-print-theme="light"
       className="print-section w-full scroll-mt-16 bg-white text-[#0B1E33]"
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 py-12 sm:px-10 lg:px-12 lg:py-16">
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center print:gap-6">
           <div className="lg:col-span-5">
             <p className="font-mono-num text-xs font-medium text-[#002C5F]">
               05. Digital Growth Ecosystem
             </p>
-            <h2 className="mt-3 font-display text-[clamp(2rem,3.4vw,3rem)] font-semibold leading-[1.08] tracking-[-0.02em] text-[#002C5F]">
+            <h2 className="mt-3 font-display text-[clamp(2rem,3.4vw,3rem)] font-semibold leading-[1.08] tracking-[-0.02em] text-[#002C5F] print:text-[2.25rem]">
               More than social media management.
             </h2>
-            <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#4A5D72] sm:text-base">
+            <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#4A5D72] sm:text-base print:text-sm">
               We are proposing a complete digital growth ecosystem for Hyundai Highway—where every
               Reel, photograph, caption, and paid campaign serves a defined commercial job inside
               the customer journey.
             </p>
-            <p className="mt-5 text-xs font-medium text-[#5A6B7D]">
+            <p className="no-print mt-5 text-xs font-medium text-[#5A6B7D]">
               Use the arrow buttons or select any stage below to step through all eight outcomes.
             </p>
           </div>
 
           <div className="lg:col-span-7">
-            <div className="relative flex min-h-[290px] w-full flex-col justify-between overflow-hidden border border-[#002C5F]/20 bg-[#040C17] p-7 text-white sm:p-9">
+            <div className="relative flex min-h-[290px] w-full flex-col justify-between overflow-hidden border border-[#002C5F]/20 bg-[#040C17] p-7 text-white sm:p-9 print:min-h-[210px] print:p-6">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute inset-0 opacity-[0.07]"
@@ -548,7 +556,7 @@ export function Section05Vision() {
                 className="pointer-events-none absolute -right-12 -top-12 h-56 w-56 rounded-full bg-[#00AAD2]/18 blur-3xl"
               />
 
-              <div className="relative z-10 flex items-center justify-between gap-4 border-b border-white/12 pb-4">
+              <div className="relative z-10 flex items-center justify-between gap-4 border-b border-white/12 pb-4 print:pb-3">
                 <span className="font-mono-num text-[11px] tracking-[0.14em] text-[#7FD3E8]">
                   DIGITAL GROWTH ECOSYSTEM
                 </span>
@@ -557,14 +565,14 @@ export function Section05Vision() {
                 </span>
               </div>
 
-              <div className="relative z-10 my-auto py-6">
-                <p className="font-mono-num text-5xl font-semibold tracking-tight text-[#00AAD2] sm:text-6xl">
+              <div className="relative z-10 my-auto py-6 print:py-3">
+                <p className="font-mono-num text-5xl font-semibold tracking-tight text-[#00AAD2] sm:text-6xl print:text-5xl">
                   {activeOutcome.step}
                 </p>
-                <h3 className="mt-2 font-display text-2xl font-semibold text-white sm:text-3xl">
+                <h3 className="mt-2 font-display text-2xl font-semibold text-white sm:text-3xl print:text-2xl">
                   {activeOutcome.name}
                 </h3>
-                <p className="mt-2 max-w-lg text-sm leading-relaxed text-white/80 sm:text-base">
+                <p className="mt-2 max-w-lg text-sm leading-relaxed text-white/80 sm:text-base print:text-xs">
                   {activeOutcome.desc}
                 </p>
               </div>
@@ -595,7 +603,7 @@ export function Section05Vision() {
                 </div>
 
                 {/* Prev / Next arrowed controls */}
-                <div className="flex items-center gap-2 shrink-0">
+                <div className="no-print flex items-center gap-2 shrink-0">
                   <button
                     type="button"
                     onClick={handlePrev}
@@ -619,7 +627,7 @@ export function Section05Vision() {
         </div>
 
         {/* 8 Connected Ecosystem Nodes */}
-        <div className="mt-12 grid grid-cols-1 gap-px bg-[#D5DEE8] border border-[#D5DEE8] sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid grid-cols-1 gap-px bg-[#D5DEE8] border border-[#D5DEE8] sm:grid-cols-2 lg:grid-cols-4 print:mt-5">
           {VISION_OUTCOMES.map((item) => {
             const active = item.step === selectedStep;
             return (
@@ -627,7 +635,7 @@ export function Section05Vision() {
                 key={item.step}
                 type="button"
                 onClick={() => setSelectedStep(item.step)}
-                className={`group flex flex-col justify-between p-6 text-left transition-colors ${
+                className={`group flex flex-col justify-between p-6 text-left transition-colors print:p-4 ${
                   active ? 'bg-[#002C5F] text-white' : 'bg-white text-[#0B1E33] hover:bg-[#F4F6F9]'
                 }`}
               >
@@ -646,7 +654,7 @@ export function Section05Vision() {
                     aria-hidden="true"
                   />
                 </div>
-                <div className="mt-5">
+                <div className="mt-5 print:mt-3">
                   <h3 className="font-display text-base font-semibold leading-snug">{item.name}</h3>
                   <p
                     className={`mt-1.5 text-xs leading-relaxed ${

@@ -28,6 +28,8 @@ export function Section14Roadmap() {
   return (
     <section
       id="roadmap"
+      data-print-page="11 / 15"
+      data-print-theme="dark"
       className="print-section w-full scroll-mt-16 bg-[#040C17] text-white"
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 py-12 sm:px-10 lg:px-12 lg:py-16">
@@ -39,7 +41,7 @@ export function Section14Roadmap() {
         </div>
 
         {/* Interactive Phase Selector Timeline */}
-        <div className="mt-10 grid grid-cols-1 gap-px bg-white/15 border border-white/15 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid grid-cols-1 gap-px bg-white/15 border border-white/15 sm:grid-cols-2 lg:grid-cols-4 print:mt-6">
           {ROADMAP_PHASES.map((phase, idx) => {
             const active = idx === phaseIdx;
             const passed = idx <= phaseIdx;
@@ -48,7 +50,7 @@ export function Section14Roadmap() {
                 key={phase.phase}
                 type="button"
                 onClick={() => setPhaseIdx(idx)}
-                className={`relative p-6 text-left transition-colors ${
+                className={`relative p-6 text-left transition-colors print:p-4 ${
                   active ? 'bg-[#002C5F] text-white' : 'bg-[#071324] text-white/75 hover:bg-[#0D1E36]'
                 }`}
               >
@@ -61,7 +63,7 @@ export function Section14Roadmap() {
                 <span className="font-mono-num text-[11px] text-[#7FD3E8] block">
                   {phase.phase} · {phase.timeline}
                 </span>
-                <h3 className="mt-2 font-display text-xl font-semibold text-white">
+                <h3 className="mt-2 font-display text-xl font-semibold text-white print:text-lg">
                   {phase.title}
                 </h3>
                 <p className="mt-2 text-xs leading-relaxed text-white/68">{phase.deliverableFocus}</p>
@@ -71,16 +73,16 @@ export function Section14Roadmap() {
         </div>
 
         {/* Active Phase Detail Panel */}
-        <div className="mt-8 grid grid-cols-1 gap-8 border border-white/15 bg-[#071324] p-7 sm:p-10 lg:grid-cols-12">
+        <div className="mt-8 grid grid-cols-1 gap-8 border border-white/15 bg-[#071324] p-7 sm:p-10 lg:grid-cols-12 print:mt-5 print:gap-6 print:p-6">
           <div className="lg:col-span-5">
             <p className="font-mono-num text-xs text-[#00AAD2]">
               {activePhase.phase} · {activePhase.timeline}
             </p>
-            <h3 className="mt-2 font-display text-3xl font-semibold text-white">
+            <h3 className="mt-2 font-display text-3xl font-semibold text-white print:text-2xl">
               {activePhase.title}
             </h3>
-            <p className="mt-4 text-base leading-relaxed text-white/80">{activePhase.summary}</p>
-            <div className="mt-6 border-t border-white/12 pt-4">
+            <p className="mt-4 text-base leading-relaxed text-white/80 print:mt-3 print:text-sm">{activePhase.summary}</p>
+            <div className="mt-6 border-t border-white/12 pt-4 print:mt-4 print:pt-3">
               <p className="text-xs text-white/55">Primary Phase Focus</p>
               <p className="mt-1 text-sm font-semibold text-[#7FD3E8]">
                 {activePhase.deliverableFocus}
@@ -88,11 +90,11 @@ export function Section14Roadmap() {
             </div>
           </div>
 
-          <div className="lg:col-span-7 border-t border-white/12 pt-6 lg:border-t-0 lg:border-l lg:pl-10 lg:pt-0">
+          <div className="lg:col-span-7 border-t border-white/12 pt-6 lg:border-t-0 lg:border-l lg:pl-10 lg:pt-0 print:pl-7">
             <h4 className="text-xs font-semibold text-[#7FD3E8]">Key Milestones</h4>
-            <ul className="mt-4 divide-y divide-white/10">
+            <ul className="mt-4 divide-y divide-white/10 print:mt-2">
               {activePhase.milestones.map((m, i) => (
-                <li key={m} className="flex items-baseline gap-4 py-3 text-sm text-white/88">
+                <li key={m} className="flex items-baseline gap-4 py-3 text-sm text-white/88 print:py-2 print:text-xs">
                   <span className="font-mono-num text-xs text-[#00AAD2] shrink-0">
                     0{i + 1}
                   </span>
@@ -140,6 +142,8 @@ export function Section15AudienceAmbition() {
   return (
     <section
       id="audience-ambition"
+      data-print-page="12 / 15"
+      data-print-theme="light"
       className="print-section w-full scroll-mt-16 bg-white text-[#0B1E33]"
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 py-12 sm:px-10 lg:px-12 lg:py-16">
@@ -184,7 +188,7 @@ export function Section15AudienceAmbition() {
                   Conceptual curve assuming illustrative starting point — replace with verified baseline in Phase 1
                 </p>
               </div>
-              <div className="inline-flex bg-white p-1 border border-[#D5DEE8]" role="group" aria-label="Growth ambition view">
+              <div className="no-print inline-flex bg-white p-1 border border-[#D5DEE8]" role="group" aria-label="Growth ambition view">
                 <button
                   type="button"
                   onClick={() => setScenario('ambition')}
@@ -306,6 +310,8 @@ export function Section17WhyRex() {
   return (
     <section
       id="why-rex"
+      data-print-page="13 / 15"
+      data-print-theme="dark"
       className="print-section w-full scroll-mt-16 bg-[#040C17] text-white"
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 py-12 sm:px-10 lg:px-12 lg:py-16">
@@ -323,17 +329,17 @@ export function Section17WhyRex() {
           </div>
         </div>
 
-        <div className="mt-12 grid grid-cols-1 gap-px bg-white/12 border border-white/12 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid grid-cols-1 gap-px bg-white/12 border border-white/12 sm:grid-cols-2 lg:grid-cols-4 print:mt-7">
           {REX_STRENGTHS.map((item) => (
-            <div key={item.number} className="bg-[#071324] p-6">
+            <div key={item.number} className="bg-[#071324] p-6 print:p-5">
               <span className="font-mono-num text-xs text-[#00AAD2]">{item.number}</span>
-              <h3 className="mt-3 font-display text-base font-semibold text-white">{item.title}</h3>
+              <h3 className="mt-3 font-display text-base font-semibold text-white print:mt-2">{item.title}</h3>
               <p className="mt-2 text-xs leading-relaxed text-white/70">{item.desc}</p>
             </div>
           ))}
         </div>
 
-        <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-white/12 pt-6 text-xs text-white/60">
+        <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-white/12 pt-6 text-xs text-white/60 print:mt-5 print:pt-4">
           <span>Full-service creative & digital growth agency · Strategy · Production · Performance</span>
           <a
             href={AGENCY_INFO.website}
@@ -354,6 +360,8 @@ export function Section18Scope({ onOpenModal }: { onOpenModal: () => void }) {
   return (
     <section
       id="scope"
+      data-print-page="14 / 15"
+      data-print-theme="light"
       className="print-section w-full scroll-mt-16 bg-white text-[#0B1E33]"
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 py-12 sm:px-10 lg:px-12 lg:py-16">
@@ -361,34 +369,34 @@ export function Section18Scope({ onOpenModal }: { onOpenModal: () => void }) {
           <p className="font-mono-num text-xs font-medium text-[#002C5F]">
             14. Monthly Retainer & Scope
           </p>
-          <h2 className="mt-3 font-display text-[clamp(2rem,3.4vw,3rem)] font-semibold leading-[1.1] tracking-[-0.02em] text-[#002C5F]">
+          <h2 className="mt-3 font-display text-[clamp(2rem,3.4vw,3rem)] font-semibold leading-[1.1] tracking-[-0.02em] text-[#002C5F] print:mt-1.5 print:text-[2.1rem]">
             One complete monthly package. Clear deliverables.
           </h2>
-          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#4A5D72]">
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#4A5D72] print:mt-1.5 print:text-xs">
             All listed services below are delivered together as a unified monthly partnership—no
             itemized splits or piecemeal billing.
           </p>
         </div>
 
-        <div className="mt-9 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
+        <div className="mt-9 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start print:mt-5 print:gap-6">
           {/* Included Services List (no individual prices or shares) */}
           <div className="overflow-x-auto border border-[#D5DEE8] lg:col-span-7">
             <table className="w-full text-left border-collapse">
               <thead>
                 <tr className="bg-[#002C5F] text-white text-xs font-semibold">
-                  <th className="py-3.5 px-5">Services Included in Package</th>
-                  <th className="py-3.5 px-5 whitespace-nowrap">Delivery</th>
-                  <th className="hidden py-3.5 px-5 sm:table-cell">Scope Note</th>
+                  <th className="py-3.5 px-5 print:py-2 print:px-3.5">Services Included in Package</th>
+                  <th className="py-3.5 px-5 whitespace-nowrap print:py-2 print:px-3.5">Delivery</th>
+                  <th className="hidden py-3.5 px-5 sm:table-cell print:py-2 print:px-3.5">Scope Note</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#D5DEE8] text-sm">
+              <tbody className="divide-y divide-[#D5DEE8] text-sm print:text-xs">
                 {MONTHLY_SCOPE_ROWS.map((row) => (
                   <tr key={row.deliverable} className="hover:bg-[#F4F6F9]">
-                    <td className="py-3.5 px-5 font-medium text-[#0B1E33]">{row.deliverable}</td>
-                    <td className="py-3.5 px-5 font-mono-num text-xs font-semibold text-[#002C5F] whitespace-nowrap">
+                    <td className="py-3.5 px-5 font-medium text-[#0B1E33] print:py-2 print:px-3.5">{row.deliverable}</td>
+                    <td className="py-3.5 px-5 font-mono-num text-xs font-semibold text-[#002C5F] whitespace-nowrap print:py-2 print:px-3.5">
                       {row.scope}
                     </td>
-                    <td className="hidden py-3.5 px-5 text-xs text-[#5A6B7D] sm:table-cell">
+                    <td className="hidden py-3.5 px-5 text-xs text-[#5A6B7D] sm:table-cell print:py-2 print:px-3.5">
                       {row.note}
                     </td>
                   </tr>
@@ -413,7 +421,7 @@ export function Section18Scope({ onOpenModal }: { onOpenModal: () => void }) {
               <button
                 type="button"
                 onClick={onOpenModal}
-                className="mt-5 inline-flex min-h-[46px] w-full items-center justify-center gap-2 bg-[#00AAD2] px-5 py-2.5 text-sm font-semibold text-[#020B16] transition-colors hover:bg-[#32C5E8]"
+                className="no-print mt-5 inline-flex min-h-[46px] w-full items-center justify-center gap-2 bg-[#00AAD2] px-5 py-2.5 text-sm font-semibold text-[#020B16] transition-colors hover:bg-[#32C5E8]"
               >
                 Confirm Partnership & Onboarding
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -488,7 +496,7 @@ export function Section19Partnership({
           drive the brand forward.
         </p>
 
-        <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
+        <div className="no-print mt-9 flex flex-wrap items-center justify-center gap-4">
           <button
             type="button"
             onClick={onOpenModal}

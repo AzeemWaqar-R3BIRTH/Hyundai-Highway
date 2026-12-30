@@ -448,7 +448,7 @@ export function CinematicIntro({
         data-testid="cinematic-intro"
         data-driving={driving ? 'true' : 'false'}
         data-plane-active={planeActive ? 'true' : 'false'}
-        className="fixed inset-0 z-30 flex h-[100dvh] w-full flex-col justify-between overflow-y-auto overflow-x-hidden bg-[#02060D] text-white pt-[env(safe-area-inset-top)] pb-[env(safe-area-inset-bottom)]"
+        className="no-print fixed inset-0 z-30 flex h-[100dvh] w-full flex-col justify-between overflow-y-auto overflow-x-hidden bg-[#02060D] text-white pt-[env(safe-area-inset-top)] pb-[env(safe-area-inset-bottom)]"
         role="region"
         aria-label="Opening sequence"
       >

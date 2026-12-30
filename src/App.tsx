@@ -173,8 +173,8 @@ export default function App() {
         }
         className={
           showIntro
-            ? 'pointer-events-none fixed inset-0 z-40 flex h-[100dvh] w-full flex-col overflow-hidden bg-[#040C17]'
-            : 'min-h-screen w-full flex flex-col bg-[#040C17]'
+            ? 'print-root pointer-events-none fixed inset-0 z-40 flex h-[100dvh] w-full flex-col overflow-hidden bg-[#040C17]'
+            : 'print-root min-h-screen w-full flex flex-col bg-[#040C17]'
         }
       >
         <TopBar

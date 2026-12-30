@@ -52,8 +52,8 @@ export function Section01Cover({ onJumpToScope }: CoverProps) {
           </h1>
 
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/80 sm:text-xl">
-            A new direction for Hyundai Highway&rsquo;s digital presence—uniting automotive
-            cinematography, disciplined brand storytelling, and full-funnel performance marketing.
+            A new direction for Hyundai Highway&rsquo;s digital presence, uniting automotive
+            cinematography, disciplined brand storytelling, and full funnel performance marketing.
           </p>
 
           <div className="no-print mt-8 flex flex-wrap items-center gap-4">
@@ -120,22 +120,22 @@ export function Section02Understanding() {
       index: '01',
       title: 'New Vehicle Sales',
       icon: CarFront,
-      audience: 'In-market SUV, sedan, hybrid, EV & commercial buyers',
-      contentFocus: 'Desirability, trim clarity, test-drive readiness & delivery proof',
+      audience: 'In market SUV, sedan, hybrid, EV & commercial buyers',
+      contentFocus: 'Desirability, trim clarity, test drive readiness & delivery proof',
       funnelGoal: 'Qualified inquiries, showroom appointments & booked test drives',
       detail:
-        'A vehicle purchase is a considered, high-trust investment. Digital communication must move buyers past raw specifications into confidence, pride of ownership, and showroom urgency.',
+        'A vehicle purchase is a considered, high trust investment. Digital communication must move buyers past raw specifications into confidence, pride of ownership, and showroom urgency.',
     },
     {
       id: 'service' as const,
       index: '02',
-      title: 'After-Sales & Service',
+      title: 'After Sales & Service',
       icon: Wrench,
-      audience: 'Existing Hyundai owners across Karachi & M-9 corridor',
+      audience: 'Existing Hyundai owners across Karachi & M9 corridor',
       contentFocus: 'Preventative maintenance, workshop transparency & advisor credibility',
-      funnelGoal: 'Consistent workshop bookings, retention & warranty-cycle visits',
+      funnelGoal: 'Consistent workshop bookings, retention & warranty cycle visits',
       detail:
-        'After-sales loyalty builds stable recurring revenue. Buyers who trust Hyundai Highway’s technicians and bay standards return for scheduled care and recommend the dealership.',
+        'After sales loyalty builds stable recurring revenue. Buyers who trust Hyundai Highway’s technicians and bay standards return for scheduled care and recommend the dealership.',
     },
     {
       id: 'parts' as const,
@@ -144,7 +144,7 @@ export function Section02Understanding() {
       icon: ShieldCheck,
       audience: 'Retail Hyundai owners, fleet operators & independent workshops',
       contentFocus: 'Authenticity verification, wear education & availability updates',
-      funnelGoal: 'Direct Parts Desk inquiries & long-term brand protection',
+      funnelGoal: 'Direct Parts Desk inquiries & long term brand protection',
       detail:
         'Counterfeit parts erode vehicle safety and owner satisfaction. Clear visual education positions Hyundai Highway’s Parts Desk as the trusted source for genuine engineering.',
     },
@@ -173,7 +173,7 @@ export function Section02Understanding() {
             <p className="text-sm leading-relaxed text-[#4A5D72] sm:text-base print:text-xs">
               As an authorized Hyundai Mega 3S dealership, Hyundai Highway serves buyers at every
               stage of ownership. Each vertical requires a separate audience strategy, creative
-              format, and advertising funnel—never one generic message.
+              format, and advertising funnel, never one generic message.
             </p>
           </div>
         </div>
@@ -315,7 +315,7 @@ export function Section03Audit() {
         <blockquote className="mt-8 max-w-4xl border-y border-[#CBD5E1] py-7 font-display text-xl font-medium leading-snug text-[#0B1E33] sm:text-2xl print:mt-4 print:py-4 print:text-lg">
           &ldquo;Hyundai Highway has already established a consistent social media presence. Our
           opportunity is to take this foundation forward through a more structured, premium and
-          performance-driven digital strategy.&rdquo;
+          performance driven digital strategy.&rdquo;
         </blockquote>
 
         {/* Verified preliminary observations (NO fake follower/engagement numbers) */}
@@ -366,7 +366,7 @@ export function Section03Audit() {
             </h3>
             <ul className="mt-3 space-y-2 text-sm text-[#3A4B5E] print:mt-2 print:space-y-1 print:text-xs">
               <li>· Established organic content archive and active posting discipline.</li>
-              <li>· Recognized Hyundai authorized 3S dealership identity and M-9 location.</li>
+              <li>· Recognized Hyundai authorized 3S dealership identity and M9 location.</li>
               <li>· Existing promotional momentum across showroom updates and vehicle lineup.</li>
             </ul>
           </div>
@@ -376,14 +376,14 @@ export function Section03Audit() {
             </h3>
             <ul className="mt-3 space-y-2 text-sm text-[#3A4B5E] print:mt-2 print:space-y-1 print:text-xs">
               <li>· Elevate video production standards, camera lighting, and color consistency.</li>
-              <li>· Transition from ad-hoc uploads into planned storytelling pillars.</li>
+              <li>· Transition from ad hoc uploads into planned storytelling pillars.</li>
               <li>· Connect organic Reels directly to paid Meta conversion funnels.</li>
             </ul>
           </div>
         </div>
 
         <p className="mt-8 text-xs text-[#5A6B7D] print:mt-4 print:text-[11px]">
-          Note: The figures above are preliminary observations provided for proposal framing—not
+          Note: The figures above are preliminary observations provided for proposal framing, not
           independently verified analytics. Baseline follower counts, reach, and engagement metrics
           will be captured directly from Meta Business Suite during Phase 1 onboarding.
         </p>
@@ -418,7 +418,7 @@ export function Section04Opportunity() {
             aria-label="Comparison view filter"
           >
             {[
-              { id: 'both' as const, label: 'Compare Side-by-Side' },
+              { id: 'both' as const, label: 'Compare Side by Side' },
               { id: 'from' as const, label: 'Current State' },
               { id: 'to' as const, label: 'Proposed Direction' },
             ].map((tab) => (
@@ -486,14 +486,14 @@ export function Section04Opportunity() {
 
 /* SECTION 05 — THE REX MEDIA VISION */
 const VISION_OUTCOMES = [
-  { step: '01', name: 'Brand Awareness', desc: 'Reach high-value Karachi audiences consistently across key corridors.' },
+  { step: '01', name: 'Brand Awareness', desc: 'Reach high value Karachi audiences consistently across key corridors.' },
   { step: '02', name: 'Brand Perception', desc: 'Match digital craft with Hyundai’s global design and engineering standard.' },
   { step: '03', name: 'Product Consideration', desc: 'Help buyers clearly understand hybrid, EV, safety, and variant advantages.' },
   { step: '04', name: 'Audience Engagement', desc: 'Earn saves, shares, and meaningful conversations instead of passive scrolling.' },
   { step: '05', name: 'Qualified Lead Generation', desc: 'Route real buyer intent through structured WhatsApp and Meta lead forms.' },
-  { step: '06', name: 'Test-Drive Bookings', desc: 'Convert online interest into confirmed behind-the-wheel experiences.' },
-  { step: '07', name: 'Showroom Visits', desc: 'Position Main Super Highway (M-9) as a welcoming destination worth visiting.' },
-  { step: '08', name: 'After-Sales Retention', desc: 'Keep owners returning for authorized maintenance and genuine Hyundai parts.' },
+  { step: '06', name: 'Test Drive Bookings', desc: 'Convert online interest into confirmed behind the wheel experiences.' },
+  { step: '07', name: 'Showroom Visits', desc: 'Position Main Super Highway (M9) as a welcoming destination worth visiting.' },
+  { step: '08', name: 'After Sales Retention', desc: 'Keep owners returning for authorized maintenance and genuine Hyundai parts.' },
 ];
 
 export function Section05Vision() {
@@ -531,7 +531,7 @@ export function Section05Vision() {
               More than social media management.
             </h2>
             <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#4A5D72] sm:text-base print:text-sm">
-              We are proposing a complete digital growth ecosystem for Hyundai Highway—where every
+              We are proposing a complete digital growth ecosystem for Hyundai Highway, where every
               Reel, photograph, caption, and paid campaign serves a defined commercial job inside
               the customer journey.
             </p>

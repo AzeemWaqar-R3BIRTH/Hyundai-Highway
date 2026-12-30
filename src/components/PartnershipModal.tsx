@@ -115,7 +115,7 @@ export function PartnershipModal({ open, onClose }: PartnershipModalProps) {
                 </a>
                 <a
                   href={`mailto:${AGENCY_INFO.email}?subject=${encodeURIComponent(
-                    `Hyundai Highway Proposal — ${values.focusArea}`
+                    `Hyundai Highway Proposal: ${values.focusArea}`
                   )}&body=${encodeURIComponent(
                     `Name: ${values.fullName}\nRole: ${values.roleTitle}\nPhone: ${values.phone}\nEmail: ${values.email}\n\n${values.notes}`
                   )}`}

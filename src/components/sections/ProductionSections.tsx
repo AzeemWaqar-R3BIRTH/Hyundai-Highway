@@ -55,8 +55,8 @@ export function Section06Production() {
               12 professional Reels. Every month.
             </h2>
             <p className="mt-2.5 max-w-2xl text-sm leading-relaxed text-white/75 print:text-xs">
-              Not random uploads—twelve purpose-built automotive films engineered across vehicle
-              sales, human trust, after-sales care, and lifestyle storytelling. Allocation stays
+              Not random uploads. Twelve purpose built automotive films engineered across vehicle
+              sales, human trust, after sales care, and lifestyle storytelling. Allocation stays
               flexible around monthly inventory, campaigns, and performance data.
             </p>
           </div>
@@ -148,7 +148,7 @@ export function Section06Production() {
               </dl>
             </div>
             <div className="mt-8 border-t border-white/12 pt-4 font-mono-num text-[11px] text-white/50 print:mt-4 print:pt-3">
-              Included in 12-Reel monthly production cadence
+              Included in 12 Reel monthly production cadence
             </div>
           </div>
         </div>
@@ -157,7 +157,7 @@ export function Section06Production() {
         <div className="p-standards-wrap mt-7 border-t border-white/12 pt-5 print:mt-4 print:pt-3">
           <div className="flex items-center gap-2 text-xs font-semibold text-[#7FD3E8]">
             <Film className="h-3.5 w-3.5" aria-hidden="true" />
-            Cinema-Grade Production Standards
+            Cinema Grade Production Standards
           </div>
           <div className="p-grid-5 mt-3 grid grid-cols-1 gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-5 print:mt-2 print:gap-x-5 print:gap-y-1.5">
             {PRODUCTION_STANDARDS.map((item) => (
@@ -188,13 +188,13 @@ export function Section08SocialManagement() {
               07. Complete Social Media Management
             </p>
             <h2 className="mt-3 font-display text-[clamp(2rem,3.4vw,3rem)] font-semibold leading-[1.1] tracking-[-0.02em] text-[#002C5F]">
-              End-to-end execution—not just video delivery.
+              End to end execution, not just video delivery.
             </h2>
           </div>
           <div className="p-col-5 lg:col-span-5">
             <p className="text-sm leading-relaxed text-[#4A5D72] sm:text-base">
               Rex Media owns the entire agreed content workflow from monthly planning and shoots to
-              scheduling, community coordination, and executive review—freeing Hyundai Highway’s
+              scheduling, community coordination, and executive review, freeing Hyundai Highway’s
               team to focus on showroom guests and conversions.
             </p>
           </div>
@@ -253,7 +253,7 @@ export function Section09Performance() {
           </h2>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-white/75 sm:text-base">
             Organic Reels build brand authority. Structured Meta advertising turns that creative
-            library into a repeatable four-stage inquiry system—refined through creative testing,
+            library into a repeatable four stage inquiry system, refined through creative testing,
             audience segmentation, and budget optimization.
           </p>
         </div>
@@ -333,9 +333,9 @@ export function Section09Performance() {
         </div>
 
         <p className="mt-8 text-xs text-white/50 print:mt-4 print:text-[11px]">
-          Performance Disclaimer: Specific lead counts, costs per lead (CPL), test-drive bookings,
+          Performance Disclaimer: Specific lead counts, costs per lead (CPL), test drive bookings,
           and vehicle sales depend on ad spend, market demand, inventory, financing terms, and sales
-          follow-up—and are never guaranteed.
+          follow up, and are never guaranteed.
         </p>
       </div>
     </section>

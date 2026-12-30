@@ -34,7 +34,7 @@ export function Section14Roadmap() {
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 py-12 sm:px-10 lg:px-12 lg:py-16">
         <div className="max-w-3xl">
-          <p className="font-mono-num text-xs text-[#7FD3E8]">11. 24-Month Growth Roadmap</p>
+          <p className="font-mono-num text-xs text-[#7FD3E8]">11. 24 Month Growth Roadmap</p>
           <h2 className="mt-3 font-display text-[clamp(2rem,3.6vw,3.15rem)] font-semibold leading-[1.1] tracking-[-0.02em] text-white">
             Structured execution across four disciplined phases.
           </h2>
@@ -132,7 +132,7 @@ export function Section15AudienceAmbition() {
 
   const levers = [
     'Consistent organic automotive Reels',
-    'High-craft editorial storytelling',
+    'High craft editorial storytelling',
     'Paid local audience acquisition',
     'Active community engagement',
     'Structured monthly brand campaigns',
@@ -156,9 +156,9 @@ export function Section15AudienceAmbition() {
               Building towards 20,000+ followers.
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-[#4A5D72] sm:text-base">
-              We propose a strategic 24-month ambition of{' '}
-              <span className="font-semibold text-[#002C5F]">15,000–20,000+ Instagram followers</span>{' '}
-              focused on relevant Karachi buyers and owners—never inflated vanity counts.
+              We propose a strategic 24 month ambition of{' '}
+              <span className="font-semibold text-[#002C5F]">15,000 to 20,000+ Instagram followers</span>{' '}
+              focused on relevant Karachi buyers and owners, never inflated vanity counts.
             </p>
 
             <div className="mt-6 border border-[#D5DEE8] bg-[#F4F6F9] p-5">
@@ -182,10 +182,10 @@ export function Section15AudienceAmbition() {
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
                 <h3 className="font-display text-lg font-semibold text-[#002C5F]">
-                  Illustrative 24-Month Growth Horizon
+                  Illustrative 24 Month Growth Horizon
                 </h3>
                 <p className="text-xs text-[#5A6B7D]">
-                  Conceptual curve assuming illustrative starting point — replace with verified baseline in Phase 1
+                  Conceptual curve assuming illustrative starting point. Replace with verified baseline in Phase 1.
                 </p>
               </div>
               <div className="no-print inline-flex bg-white p-1 border border-[#D5DEE8]" role="group" aria-label="Growth ambition view">
@@ -219,7 +219,7 @@ export function Section15AudienceAmbition() {
                 viewBox={`0 0 ${width} ${height}`}
                 className="p-chart-svg w-full h-auto min-w-[420px]"
                 role="img"
-                aria-label="Illustrative 24-month Instagram audience growth horizon chart from baseline to 15,000-20,000 followers"
+                aria-label="Illustrative 24 month Instagram audience growth horizon chart from baseline to 15,000 to 20,000 followers"
               >
                 {[5000, 10000, 15000, 20000].map((tick) => (
                   <g key={tick}>
@@ -340,7 +340,7 @@ export function Section17WhyRex() {
         </div>
 
         <div className="p-row mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-white/12 pt-6 text-xs text-white/60 print:mt-5 print:pt-4">
-          <span>Full-service creative & digital growth agency · Strategy · Production · Performance</span>
+          <span>Full service creative & digital growth agency · Strategy · Production · Performance</span>
           <a
             href={AGENCY_INFO.website}
             target="_blank"
@@ -373,8 +373,8 @@ export function Section18Scope({ onOpenModal }: { onOpenModal: () => void }) {
             One complete monthly package. Clear deliverables.
           </h2>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#4A5D72] print:mt-1.5 print:text-xs">
-            All listed services below are delivered together as a unified monthly partnership—no
-            itemized splits or piecemeal billing.
+            All listed services below are delivered together as a unified monthly package with no
+            itemized pricing.
           </p>
         </div>
 
@@ -435,7 +435,7 @@ export function Section18Scope({ onOpenModal }: { onOpenModal: () => void }) {
               <ul className="mt-3 space-y-2 text-xs leading-relaxed text-[#4A5D72]">
                 <li>· Paid media / Meta advertising spend budget</li>
                 <li>· Additional shoot days beyond 1 planned day / month</li>
-                <li>· Third-party production rentals, permits or drone fees</li>
+                <li>· Third party production rentals, permits or drone fees</li>
               </ul>
             </div>
           </div>

@@ -152,7 +152,7 @@ export function buildWhatsAppPrefillUrl(phone: string, values: InquiryFormValues
   const lines = [
     'Hello Rex Media,',
     `My name is ${values.fullName.trim()}${values.roleTitle.trim() ? ` (${values.roleTitle.trim()})` : ''}.`,
-    `I would like to discuss the Hyundai Highway Digital Growth Proposal — Focus: ${values.focusArea}.`,
+    `I would like to discuss the Hyundai Highway Digital Growth Proposal. Focus: ${values.focusArea}.`,
     `Email: ${values.email.trim()}`,
     `Phone: ${values.phone.trim()}`,
   ];

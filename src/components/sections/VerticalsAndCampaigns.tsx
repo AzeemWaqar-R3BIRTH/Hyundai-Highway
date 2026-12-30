@@ -155,7 +155,7 @@ export function Section13HumanCentric() {
           <div className="p-col-5 flex flex-col justify-between lg:col-span-5">
             <div>
               <p className="font-mono-num text-xs font-medium text-[#002C5F]">
-                10. Human-Centric Branding
+                10. Human Centric Branding
               </p>
               <h2 className="mt-3 font-display text-[clamp(2rem,3.6vw,3.15rem)] font-semibold leading-[1.08] tracking-[-0.02em] text-[#002C5F] print:text-[2.2rem]">
                 People connect with people, not just products.

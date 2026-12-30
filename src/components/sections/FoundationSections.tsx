@@ -34,17 +34,17 @@ export function Section01Cover({ onJumpToScope }: CoverProps) {
       </div>
 
       {/* Main focal content */}
-      <div className="relative z-10 mx-auto grid w-full max-w-[1440px] flex-1 grid-cols-1 items-center gap-10 px-6 py-12 sm:px-10 lg:grid-cols-12 lg:gap-8 lg:px-12">
-        <div className="animate-fade-up lg:col-span-6">
+      <div className="p-grid-12 p-items-center relative z-10 mx-auto grid w-full max-w-[1440px] flex-1 grid-cols-1 items-center gap-10 px-6 py-12 sm:px-10 lg:grid-cols-12 lg:gap-8 lg:px-12">
+        <div className="p-col-6 p-cover-copy animate-fade-up lg:col-span-6">
           <div className="mb-8 flex items-center gap-5">
             <HyundaiLogoLockup size="md" variant="dark" />
             <span className="h-8 w-px bg-white/25" aria-hidden="true" />
             <RexLogoLockup size="md" variant="dark" />
           </div>
 
-          <p className="font-mono-num text-xs tracking-[0.14em] text-[#7FD3E8] print:text-[10px] print:tracking-[0.1em] print:whitespace-nowrap">
+          <p className="font-mono-num text-xs tracking-[0.14em] text-[#7FD3E8] print:text-[8.5pt] print:leading-snug print:tracking-[0.08em]">
             <span>01. Executive Digital Growth Proposal</span>
-            <span className="hidden sm:inline"> · Hyundai Highway × Rex Media</span>
+            <span className="p-inline hidden sm:inline"> · Hyundai Highway × Rex Media</span>
           </p>
 
           <h1 className="mt-5 font-display text-[clamp(2.5rem,5.2vw,4.5rem)] font-semibold leading-[1.04] tracking-[-0.028em] text-white">
@@ -68,8 +68,8 @@ export function Section01Cover({ onJumpToScope }: CoverProps) {
         </div>
 
         {/* Authentic 2024 Hyundai Sonata N Line showcase */}
-        <div className="relative flex flex-col items-center justify-center lg:col-span-6">
-          <div className="relative w-full max-w-[660px]">
+        <div className="p-col-6 relative flex flex-col items-center justify-center lg:col-span-6">
+          <div className="p-cover-car relative w-full max-w-[660px]">
             <div
               aria-hidden="true"
               className="pointer-events-none absolute -bottom-2 left-[8%] right-[8%] h-10 rounded-full bg-black/80 blur-xl"
@@ -92,8 +92,8 @@ export function Section01Cover({ onJumpToScope }: CoverProps) {
       </div>
 
       {/* Bottom verified metadata bar */}
-      <div className="relative z-10 border-t border-white/12 bg-[#040C17]/85 backdrop-blur-sm">
-        <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-6 py-4 text-xs text-white/70 sm:px-10 lg:px-12">
+      <div className="p-bar relative z-10 border-t border-white/12 bg-[#040C17]/85 backdrop-blur-sm">
+        <div className="p-row mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-6 py-4 text-xs text-white/70 sm:px-10 lg:px-12 print:gap-8 print:text-[7.5pt]">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <span>{CLIENT_INFO.type}</span>
             <span aria-hidden="true">·</span>
@@ -101,7 +101,7 @@ export function Section01Cover({ onJumpToScope }: CoverProps) {
             <span aria-hidden="true">·</span>
             <span>Prepared by Rex Media (Est. 2022)</span>
           </div>
-          <span className="text-[11px] text-white/50">
+          <span className="text-[11px] text-white/50 print:text-[7.2pt] print:whitespace-nowrap">
             2024 Hyundai Sonata N Line featured · Production shoots use Hyundai Highway fleet
           </span>
         </div>
@@ -160,8 +160,8 @@ export function Section02Understanding() {
       className="print-section w-full scroll-mt-16 bg-white text-[#0B1E33]"
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 py-14 sm:px-10 lg:px-12 lg:py-20">
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end">
-          <div className="lg:col-span-7">
+        <div className="p-grid-12 p-items-end grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end">
+          <div className="p-col-7 lg:col-span-7">
             <p className="font-mono-num text-xs font-medium text-[#002C5F]">
               02. Understanding Hyundai Highway
             </p>
@@ -169,7 +169,7 @@ export function Section02Understanding() {
               Three distinct business verticals. One dealership ecosystem.
             </h2>
           </div>
-          <div className="lg:col-span-5">
+          <div className="p-col-5 lg:col-span-5">
             <p className="text-sm leading-relaxed text-[#4A5D72] sm:text-base print:text-xs">
               As an authorized Hyundai Mega 3S dealership, Hyundai Highway serves buyers at every
               stage of ownership. Each vertical requires a separate audience strategy, creative
@@ -205,8 +205,8 @@ export function Section02Understanding() {
         </div>
 
         {/* Interactive 3-Pillar Explorer */}
-        <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch print:mt-5 print:gap-5">
-          <div className="flex flex-col divide-y divide-[#D5DEE8] border-y border-[#D5DEE8] lg:col-span-5">
+        <div className="p-grid-12 p-items-stretch p-gap-top mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch print:mt-5 print:gap-5">
+          <div className="p-col-5 flex flex-col divide-y divide-[#D5DEE8] border-y border-[#D5DEE8] lg:col-span-5">
             {pillars.map((pillar) => {
               const Icon = pillar.icon;
               const active = pillar.id === activePillar;
@@ -249,7 +249,7 @@ export function Section02Understanding() {
             })}
           </div>
 
-          <div className="flex flex-col justify-between bg-[#F4F6F9] p-7 sm:p-10 lg:col-span-7 border border-[#D5DEE8] print:p-6">
+          <div className="p-col-7 flex flex-col justify-between bg-[#F4F6F9] p-7 sm:p-10 lg:col-span-7 border border-[#D5DEE8] print:p-6">
             <div>
               <p className="font-mono-num text-xs text-[#002C5F]">
                 Vertical {current.index} · Strategic Focus
@@ -261,7 +261,7 @@ export function Section02Understanding() {
                 {current.detail}
               </p>
 
-              <dl className="mt-8 grid grid-cols-1 gap-6 border-t border-[#D5DEE8] pt-6 sm:grid-cols-2 print:mt-5 print:gap-4 print:pt-4">
+              <dl className="p-grid-2 mt-8 grid grid-cols-1 gap-6 border-t border-[#D5DEE8] pt-6 sm:grid-cols-2 print:mt-5 print:gap-4 print:pt-4">
                 <div>
                   <dt className="text-xs font-semibold text-[#002C5F]">Content Direction</dt>
                   <dd className="mt-1.5 text-sm leading-relaxed text-[#4A5D72] print:text-xs">
@@ -319,7 +319,7 @@ export function Section03Audit() {
         </blockquote>
 
         {/* Verified preliminary observations (NO fake follower/engagement numbers) */}
-        <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3 print:mt-5 print:gap-5">
+        <div className="p-grid-3 p-audit-row mt-10 grid grid-cols-1 gap-8 md:grid-cols-3 print:mt-5 print:gap-5">
           <div className="bg-white p-7 border border-[#D5DEE8] print:p-5">
             <p className="font-mono-num text-4xl font-semibold tracking-tight text-[#002C5F] print:text-3xl">
               ~778
@@ -359,7 +359,7 @@ export function Section03Audit() {
         </div>
 
         {/* Preliminary observation breakdown */}
-        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 print:mt-5 print:gap-5">
+        <div className="p-grid-2 p-audit-row mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 print:mt-5 print:gap-5">
           <div className="border-t border-[#CBD5E1] pt-5 print:pt-3">
             <h3 className="font-display text-sm font-semibold text-[#002C5F]">
               Observed Strengths Worth Protecting
@@ -443,11 +443,11 @@ export function Section04Opportunity() {
           {TRANSFORMATION_ROWS.map((row) => (
             <div
               key={row.dimension}
-              className={`grid grid-cols-1 gap-4 py-6 lg:items-start print:py-2.5 ${
+              className={`p-grid-12 p-items-start p-opp-row grid grid-cols-1 gap-4 py-6 lg:items-start print:py-2.5 ${
                 focus === 'both' ? 'lg:grid-cols-12 lg:gap-8' : 'lg:grid-cols-12 lg:gap-8'
               }`}
             >
-              <div className="lg:col-span-3">
+              <div className="p-col-3 lg:col-span-3">
                 <h3 className="font-display text-base font-semibold text-white print:text-sm">
                   {row.dimension}
                 </h3>
@@ -457,14 +457,14 @@ export function Section04Opportunity() {
               </div>
 
               {(focus === 'both' || focus === 'from') && (
-                <div className={focus === 'both' ? 'lg:col-span-4' : 'lg:col-span-9'}>
+                <div className={focus === 'both' ? 'p-col-4 lg:col-span-4' : 'p-col-9 lg:col-span-9'}>
                   <span className="font-mono-num text-[11px] text-white/45">FROM</span>
                   <p className="mt-1 text-sm leading-relaxed text-white/62 print:text-xs">{row.from}</p>
                 </div>
               )}
 
               {(focus === 'both' || focus === 'to') && (
-                <div className={focus === 'both' ? 'lg:col-span-5' : 'lg:col-span-9'}>
+                <div className={focus === 'both' ? 'p-col-5 lg:col-span-5' : 'p-col-9 lg:col-span-9'}>
                   <span className="font-mono-num text-[11px] text-[#00AAD2]">TO</span>
                   <p className="mt-1 text-sm font-medium leading-relaxed text-white print:text-xs">
                     {row.to}
@@ -522,8 +522,8 @@ export function Section05Vision() {
       className="print-section w-full scroll-mt-16 bg-white text-[#0B1E33]"
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 py-12 sm:px-10 lg:px-12 lg:py-16">
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center print:gap-6">
-          <div className="lg:col-span-5">
+        <div className="p-grid-12 p-items-center grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center print:gap-6">
+          <div className="p-col-5 lg:col-span-5">
             <p className="font-mono-num text-xs font-medium text-[#002C5F]">
               05. Digital Growth Ecosystem
             </p>
@@ -540,8 +540,8 @@ export function Section05Vision() {
             </p>
           </div>
 
-          <div className="lg:col-span-7">
-            <div className="relative flex min-h-[290px] w-full flex-col justify-between overflow-hidden border border-[#002C5F]/20 bg-[#040C17] p-7 text-white sm:p-9 print:min-h-[210px] print:p-6">
+          <div className="p-col-7 lg:col-span-7">
+            <div className="p-vision-stage relative flex min-h-[290px] w-full flex-col justify-between overflow-hidden border border-[#002C5F]/20 bg-[#040C17] p-7 text-white sm:p-9 print:min-h-[210px] print:p-6">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute inset-0 opacity-[0.07]"
@@ -627,7 +627,7 @@ export function Section05Vision() {
         </div>
 
         {/* 8 Connected Ecosystem Nodes */}
-        <div className="mt-12 grid grid-cols-1 gap-px bg-[#D5DEE8] border border-[#D5DEE8] sm:grid-cols-2 lg:grid-cols-4 print:mt-5">
+        <div className="p-grid-4 p-vision-nodes mt-12 grid grid-cols-1 gap-px bg-[#D5DEE8] border border-[#D5DEE8] sm:grid-cols-2 lg:grid-cols-4 print:mt-5">
           {VISION_OUTCOMES.map((item) => {
             const active = item.step === selectedStep;
             return (

@@ -46,7 +46,7 @@ export function Section06Production() {
       className="print-section w-full scroll-mt-16 bg-[#040C17] text-white"
     >
       <div className="mx-auto w-full max-w-[1440px] px-5 py-16 sm:px-10 sm:py-20 lg:px-12 lg:py-24">
-        <div className="flex flex-col justify-between gap-5 lg:flex-row lg:items-end print:gap-3">
+        <div className="p-row-end flex flex-col justify-between gap-5 lg:flex-row lg:items-end print:gap-3">
           <div className="max-w-3xl">
             <p className="font-mono-num text-xs text-[#7FD3E8]">
               06. Professional Content Production
@@ -60,7 +60,7 @@ export function Section06Production() {
               flexible around monthly inventory, campaigns, and performance data.
             </p>
           </div>
-          <div className="font-mono-num text-left lg:text-right">
+          <div className="p-right font-mono-num text-left lg:text-right shrink-0">
             <span className="block text-3xl font-semibold text-[#00AAD2]">12</span>
             <span className="text-xs text-white/60">Reels / Month · 1 Planned Shoot Day</span>
           </div>
@@ -85,8 +85,8 @@ export function Section06Production() {
         </div>
 
         {/* Master-Detail Reel Explorer */}
-        <div className="mt-6 grid grid-cols-1 gap-7 lg:grid-cols-12 lg:items-start print:mt-4 print:gap-5">
-          <div className="grid grid-cols-1 gap-px bg-white/12 border border-white/12 sm:grid-cols-2 lg:col-span-7">
+        <div className="p-grid-12 p-items-start mt-6 grid grid-cols-1 gap-7 lg:grid-cols-12 lg:items-start print:mt-4 print:gap-5">
+          <div className="p-col-7 p-grid-2 grid grid-cols-1 gap-px bg-white/12 border border-white/12 sm:grid-cols-2 lg:col-span-7">
             {filteredReels.map((reel) => {
               const active = reel.id === activeReel.id;
               return (
@@ -94,7 +94,7 @@ export function Section06Production() {
                   key={reel.id}
                   type="button"
                   onClick={() => setSelectedReelId(reel.id)}
-                  className={`flex min-h-[84px] flex-col justify-between p-4 text-left transition-colors print:min-h-[48px] print:p-2.5 ${
+                  className={`p-reel-btn flex min-h-[84px] flex-col justify-between p-4 text-left transition-colors print:min-h-[48px] print:p-2.5 ${
                     active
                       ? 'bg-[#002C5F] text-white'
                       : 'bg-[#071324] text-white/80 hover:bg-[#0D1E36]'
@@ -116,7 +116,7 @@ export function Section06Production() {
             })}
           </div>
 
-          <div className="flex flex-col justify-between border border-white/15 bg-[#071324] p-7 sm:p-8 lg:col-span-5 print:p-5">
+          <div className="p-col-5 flex flex-col justify-between border border-white/15 bg-[#071324] p-7 sm:p-8 lg:col-span-5 print:p-5">
             <div>
               <p className="font-mono-num text-xs text-[#00AAD2]">
                 Format {activeReel.id < 10 ? `0${activeReel.id}` : activeReel.id} of 12 ·{' '}
@@ -154,12 +154,12 @@ export function Section06Production() {
         </div>
 
         {/* Production Standards Strip */}
-        <div className="mt-7 border-t border-white/12 pt-5 print:mt-4 print:pt-3">
+        <div className="p-standards-wrap mt-7 border-t border-white/12 pt-5 print:mt-4 print:pt-3">
           <div className="flex items-center gap-2 text-xs font-semibold text-[#7FD3E8]">
             <Film className="h-3.5 w-3.5" aria-hidden="true" />
             Cinema-Grade Production Standards
           </div>
-          <div className="mt-3 grid grid-cols-1 gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-5 print:mt-2 print:gap-x-5 print:gap-y-1.5">
+          <div className="p-grid-5 mt-3 grid grid-cols-1 gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-5 print:mt-2 print:gap-x-5 print:gap-y-1.5">
             {PRODUCTION_STANDARDS.map((item) => (
               <p key={item} className="text-xs leading-relaxed text-white/70 print:text-[10.5px] print:leading-snug">
                 · {item}
@@ -182,8 +182,8 @@ export function Section08SocialManagement() {
       className="print-section w-full scroll-mt-16 bg-[#F4F6F9] text-[#0B1E33]"
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 py-12 sm:px-10 lg:px-12 lg:py-16">
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
-          <div className="lg:col-span-7">
+        <div className="p-grid-12 p-items-end grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
+          <div className="p-col-7 lg:col-span-7">
             <p className="font-mono-num text-xs font-medium text-[#002C5F]">
               07. Complete Social Media Management
             </p>
@@ -191,7 +191,7 @@ export function Section08SocialManagement() {
               End-to-end execution—not just video delivery.
             </h2>
           </div>
-          <div className="lg:col-span-5">
+          <div className="p-col-5 lg:col-span-5">
             <p className="text-sm leading-relaxed text-[#4A5D72] sm:text-base">
               Rex Media owns the entire agreed content workflow from monthly planning and shoots to
               scheduling, community coordination, and executive review—freeing Hyundai Highway’s
@@ -201,9 +201,9 @@ export function Section08SocialManagement() {
         </div>
 
         {/* 14-Point Managed Workflow Grid */}
-        <div className="mt-8 grid grid-cols-1 gap-px bg-[#D5DEE8] border border-[#D5DEE8] sm:grid-cols-2 lg:grid-cols-4">
+        <div className="p-grid-4 mt-8 grid grid-cols-1 gap-px bg-[#D5DEE8] border border-[#D5DEE8] sm:grid-cols-2 lg:grid-cols-4">
           {SMM_WORKFLOW_STEPS.map((item) => (
-            <div key={item.step} className="bg-white p-5 flex flex-col justify-between">
+            <div key={item.step} className="p-smm-cell bg-white p-5 flex flex-col justify-between">
               <div className="flex items-center justify-between">
                 <span className="font-mono-num text-xs font-semibold text-[#002C5F]">
                   {item.step}
@@ -215,7 +215,7 @@ export function Section08SocialManagement() {
               </p>
             </div>
           ))}
-          <div className="bg-[#002C5F] p-5 text-white sm:col-span-2 flex flex-col justify-center">
+          <div className="p-col-2 p-smm-cell bg-[#002C5F] p-5 text-white sm:col-span-2 flex flex-col justify-center">
             <h3 className="font-display text-lg font-semibold">
               Flexible Scope for Stories, Carousels & Statics
             </h3>
@@ -258,9 +258,9 @@ export function Section09Performance() {
           </p>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center print:mt-6 print:gap-6">
+        <div className="p-grid-12 p-items-center mt-10 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center print:mt-6 print:gap-6">
           {/* Interactive Stepped Funnel Visual */}
-          <div className="flex flex-col items-center gap-3 lg:col-span-5 print:gap-2">
+          <div className="p-col-5 flex flex-col items-center gap-3 lg:col-span-5 print:gap-2">
             {FUNNEL_STAGES.map((f, idx) => {
               const active = f.id === activeId;
               return (
@@ -269,14 +269,14 @@ export function Section09Performance() {
                   type="button"
                   onClick={() => setActiveId(f.id)}
                   style={{ ['--funnel-w' as string]: widthPercents[idx] }}
-                  className={`flex min-h-[76px] w-full sm:w-[var(--funnel-w)] items-center justify-between gap-4 border px-5 py-4 text-left transition-all duration-200 print:min-h-[60px] print:px-4 print:py-2.5 ${
+                  className={`p-funnel-btn flex min-h-[76px] w-full sm:w-[var(--funnel-w)] items-center justify-between gap-4 border px-5 py-4 text-left transition-all duration-200 print:min-h-[60px] print:px-4 print:py-2.5 ${
                     active
                       ? 'border-[#00AAD2] bg-[#002C5F] text-white scale-[1.015]'
                       : 'border-white/15 bg-[#0A1829] text-white/75 hover:border-white/35 hover:text-white'
                   }`}
                 >
-                  <div>
-                    <span className="font-mono-num text-[11px] text-[#7FD3E8] block">
+                  <div className="min-w-0">
+                    <span className="font-mono-num text-[11px] text-[#7FD3E8] block print:text-[7pt] print:whitespace-nowrap">
                       {f.stage} · {f.shareLabel}
                     </span>
                     <span className="font-display text-lg font-semibold text-white print:text-base">
@@ -296,7 +296,7 @@ export function Section09Performance() {
           </div>
 
           {/* Selected Stage Detail Panel */}
-          <div className="border border-white/15 bg-[#071324] p-7 sm:p-10 lg:col-span-7 print:p-6">
+          <div className="p-col-7 border border-white/15 bg-[#071324] p-7 sm:p-10 lg:col-span-7 print:p-6">
             <p className="font-mono-num text-xs text-[#00AAD2]">
               {stage.stage} · {stage.shareLabel}
             </p>
@@ -305,7 +305,7 @@ export function Section09Performance() {
             </h3>
             <p className="mt-3 text-base leading-relaxed text-white/80 print:mt-2 print:text-sm">{stage.goal}</p>
 
-            <div className="mt-7 grid grid-cols-1 gap-6 border-t border-white/12 pt-6 sm:grid-cols-2 print:mt-4 print:gap-4 print:pt-4">
+            <div className="p-grid-2 mt-7 grid grid-cols-1 gap-6 border-t border-white/12 pt-6 sm:grid-cols-2 print:mt-4 print:gap-4 print:pt-4">
               <div>
                 <h4 className="text-xs font-semibold text-[#7FD3E8]">Core Campaign Tactics</h4>
                 <ul className="mt-3 space-y-2 text-sm text-white/80 print:mt-2 print:space-y-1.5 print:text-xs">

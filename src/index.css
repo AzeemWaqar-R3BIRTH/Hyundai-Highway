@@ -286,7 +286,10 @@
   }
 }
 
-/* Executive Full-Bleed A4 Landscape PDF Deck Export */
+/* Executive Full-Bleed A4 Landscape PDF Deck Export
+   Uses explicit breakpoint-independent grid/flex rules (.p-*) so Chrome/Safari/Edge
+   print dialogs never collapse desktop slides into stacked mobile layouts regardless
+   of internal print viewport width, DPI scaling, or browser zoom. */
 @media print {
   @page {
     size: A4 landscape;
@@ -301,6 +304,7 @@
     color-adjust: exact !important;
     animation: none !important;
     transition: none !important;
+    box-sizing: border-box !important;
   }
 
   html,
@@ -310,6 +314,7 @@
     padding: 0 !important;
     background: #040C17 !important;
     overflow: visible !important;
+    font-size: 15px !important;
   }
 
   .no-print {
@@ -361,80 +366,178 @@
     page-break-after: auto !important;
   }
 
-  /* Keep cover and closing bars anchored cleanly top-to-bottom */
   .print-section#cover,
   .print-section#partnership {
     justify-content: space-between !important;
   }
 
-  /* Compact editorial inner container padding so every section fits 210mm with balanced margins */
-  .print-section > div:not([aria-hidden='true']):not(.print-keep-pad) {
-    padding-top: 10mm !important;
-    padding-bottom: 14mm !important;
-    padding-left: 14mm !important;
-    padding-right: 14mm !important;
+  /* Inner container framing (exact 14mm horizontal margins, clean clearance above footer) */
+  .print-section > div:not([aria-hidden='true']):not(.p-bar) {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 9mm 14mm 15mm 14mm !important;
   }
 
-  .print-section#cover > div.border-t,
+  .print-section#cover > .p-bar,
   .print-section#partnership > footer {
-    padding-top: 0 !important;
-    padding-bottom: 0 !important;
-    padding-left: 0 !important;
-    padding-right: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
   }
 
-  /* Subtle fade-up animations must stay fully visible in PDF */
+  .print-section#cover > .p-bar > div,
+  .print-section#partnership > footer > div {
+    max-width: none !important;
+    padding: 4mm 14mm !important;
+  }
+
+  /* Explicit Breakpoint-Independent Grid System */
+  .p-grid-12 {
+    display: grid !important;
+    grid-template-columns: repeat(12, minmax(0, 1fr)) !important;
+  }
+
+  .p-grid-2 {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .p-grid-3 {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  .p-grid-4 {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+
+  .p-grid-5 {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  }
+
+  .p-col-2 { grid-column: span 2 / span 2 !important; }
+  .p-col-3 { grid-column: span 3 / span 3 !important; }
+  .p-col-4 { grid-column: span 4 / span 4 !important; }
+  .p-col-5 { grid-column: span 5 / span 5 !important; }
+  .p-col-6 { grid-column: span 6 / span 6 !important; }
+  .p-col-7 { grid-column: span 7 / span 7 !important; }
+  .p-col-8 { grid-column: span 8 / span 8 !important; }
+  .p-col-9 { grid-column: span 9 / span 9 !important; }
+
+  .p-row {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+  }
+
+  .p-row-end {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-end !important;
+    justify-content: space-between !important;
+  }
+
+  .p-items-center { align-items: center !important; }
+  .p-items-start { align-items: flex-start !important; }
+  .p-items-end { align-items: flex-end !important; }
+  .p-items-stretch { align-items: stretch !important; }
+  .p-justify-end { justify-content: flex-end !important; }
+  .p-left { text-align: left !important; }
+  .p-right { text-align: right !important; }
+
+  .p-inline { display: inline !important; }
+  .p-cell { display: table-cell !important; }
+  .p-funnel-btn { width: var(--funnel-w) !important; min-width: 68% !important; }
+  .p-border-l {
+    border-top-width: 0 !important;
+    border-left: 1px solid rgba(255, 255, 255, 0.14) !important;
+    padding-top: 0 !important;
+    padding-left: 7mm !important;
+  }
+
+  .print-section#cover h1 { font-size: 46pt !important; line-height: 1.03 !important; }
+  .print-section#partnership h2 { font-size: 40pt !important; line-height: 1.06 !important; }
+  .print-section:not(#cover):not(#partnership) h2 { font-size: 27pt !important; line-height: 1.08 !important; }
+  .print-section#why-rex h2 { font-size: 26pt !important; line-height: 1.1 !important; }
+
   .animate-fade-up,
   .animate-slide-enter {
     opacity: 1 !important;
     transform: none !important;
   }
 
-  /* Eliminate shadow blur artifacts & heavy scroll overflow in tables/charts */
-  .overflow-x-auto {
-    overflow: visible !important;
+  .overflow-x-auto { overflow: visible !important; }
+  a[href]::after { content: none !important; }
+
+  .p-chart-svg {
+    min-width: 0 !important;
+    width: 100% !important;
+    height: auto !important;
   }
 
-  /* Prevent link URL expansion clutter in PDFs */
-  a[href]::after {
-    content: none !important;
-  }
-
-  /* Running slide footer chrome on inner content pages (02–14) */
+  /* Running slide footer hairline + labels on interior pages (02–14) */
   .print-section[data-print-page]::before {
     content: 'HYUNDAI HIGHWAY × REX MEDIA  ·  DIGITAL GROWTH PROPOSAL';
     position: absolute;
     left: 14mm;
-    bottom: 5.5mm;
+    right: 14mm;
+    bottom: 4.8mm;
+    padding-top: 2.2mm;
+    border-top: 0.5pt solid rgba(11, 30, 51, 0.14);
     z-index: 20;
     font-family: 'IBM Plex Mono', monospace;
-    font-size: 7pt;
+    font-size: 6.5pt;
     letter-spacing: 0.14em;
-    color: rgba(11, 30, 51, 0.45);
+    color: rgba(11, 30, 51, 0.48);
   }
 
   .print-section[data-print-page]::after {
     content: attr(data-print-page);
     position: absolute;
     right: 14mm;
-    bottom: 5.5mm;
-    z-index: 20;
+    bottom: 4.8mm;
+    padding-top: 2.2mm;
+    z-index: 21;
     font-family: 'IBM Plex Mono', monospace;
-    font-size: 7pt;
+    font-size: 6.5pt;
     letter-spacing: 0.14em;
-    color: rgba(0, 44, 95, 0.65);
+    color: rgba(0, 44, 95, 0.72);
   }
 
   .print-section[data-print-theme='dark'][data-print-page]::before {
-    color: rgba(255, 255, 255, 0.42);
+    border-top-color: rgba(255, 255, 255, 0.14);
+    color: rgba(255, 255, 255, 0.44);
   }
 
   .print-section[data-print-theme='dark'][data-print-page]::after {
-    color: rgba(127, 211, 232, 0.8);
+    color: rgba(127, 211, 232, 0.85);
   }
 
-  /* Subtle hairline above running footer on pages 02–14 */
-  .print-section[data-print-page] .print-footer-rule {
-    border-top: 0.5pt solid rgba(11, 30, 51, 0.12);
-  }
+  /* Explicit per-slide print spacing so zero page overflows at any viewport width */
+  .print-section#cover .p-cover-car { max-width: 132mm !important; }
+  .print-section#cover .p-cover-copy p { font-size: 13pt !important; line-height: 1.48 !important; }
+  .print-section#understanding .p-gap-top { margin-top: 5mm !important; gap: 5mm !important; }
+  .print-section#audit blockquote { margin-top: 5mm !important; padding: 4mm 0 !important; font-size: 15pt !important; }
+  .print-section#audit .p-audit-row { margin-top: 5mm !important; gap: 5mm !important; }
+  .print-section#opportunity .p-opp-row { padding: 2.8mm 0 !important; column-gap: 6mm !important; }
+  .print-section#vision .p-vision-stage { min-height: 58mm !important; padding: 6mm !important; }
+  .print-section#vision .p-vision-nodes { margin-top: 5mm !important; }
+  .print-section#production .p-reel-btn { min-height: 14.5mm !important; padding: 2.8mm 3.4mm !important; }
+  .print-section#production .p-standards-wrap { margin-top: 4.5mm !important; padding-top: 3mm !important; }
+  .print-section#social-management .p-smm-cell { padding: 4mm !important; }
+  .print-section#verticals .p-vert-card { aspect-ratio: auto !important; height: 100% !important; min-height: 104mm !important; padding: 7mm !important; }
+  .print-section#human-centric .p-hc-row { padding: 2.7mm 0 !important; }
+  .print-section#human-centric .p-trust-box { margin-top: 4.5mm !important; padding: 4.5mm !important; }
+  .print-section#roadmap .p-phase-card { padding: 4.5mm !important; }
+  .print-section#roadmap .p-phase-detail { margin-top: 5mm !important; padding: 6mm !important; }
+  .print-section#why-rex .p-strength-card { padding: 4.5mm !important; }
+  .print-section#scope td,
+  .print-section#scope th { padding: 2.6mm 3.6mm !important; font-size: 8.8pt !important; line-height: 1.3 !important; }
+  .print-section#scope .p-retainer-box { padding: 5.5mm !important; }
+  .print-section#scope .p-retainer-box > div > div:first-child { height: 36mm !important; }
+  .print-section#scope .p-exclusions-box { padding: 4.5mm !important; }
 }

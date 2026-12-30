@@ -54,9 +54,9 @@ export function Section10Verticals() {
         </div>
 
         {/* Dedicated Visual Deep Dive */}
-        <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch print:mt-5 print:gap-5">
-          <div className="lg:col-span-6">
-            <div className="relative flex aspect-[4/3] w-full flex-col justify-between overflow-hidden bg-[#040C17] p-7 text-white sm:p-10 lg:h-full print:aspect-auto print:h-full print:p-6">
+        <div className="p-grid-12 p-items-stretch mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch print:mt-5 print:gap-5">
+          <div className="p-col-6 lg:col-span-6">
+            <div className="p-vert-card relative flex aspect-[4/3] w-full flex-col justify-between overflow-hidden bg-[#040C17] p-7 text-white sm:p-10 lg:h-full print:aspect-auto print:h-full print:p-6">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute inset-0 opacity-[0.06]"
@@ -102,7 +102,7 @@ export function Section10Verticals() {
             </div>
           </div>
 
-          <div className="flex flex-col justify-between bg-[#F4F6F9] border border-[#D5DEE8] p-7 sm:p-10 lg:col-span-6 print:p-6">
+          <div className="p-col-6 flex flex-col justify-between bg-[#F4F6F9] border border-[#D5DEE8] p-7 sm:p-10 lg:col-span-6 print:p-6">
             <div>
               <p className="font-mono-num text-xs font-semibold text-[#002C5F]">
                 {vertical.code}
@@ -151,8 +151,8 @@ export function Section13HumanCentric() {
       className="print-section w-full scroll-mt-16 bg-[#F4F6F9] text-[#0B1E33]"
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 py-12 sm:px-10 lg:px-12 lg:py-16">
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-stretch print:gap-7">
-          <div className="flex flex-col justify-between lg:col-span-5">
+        <div className="p-grid-12 p-items-stretch grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-stretch print:gap-7">
+          <div className="p-col-5 flex flex-col justify-between lg:col-span-5">
             <div>
               <p className="font-mono-num text-xs font-medium text-[#002C5F]">
                 10. Human-Centric Branding
@@ -167,11 +167,11 @@ export function Section13HumanCentric() {
               </p>
             </div>
 
-            <div className="mt-8 bg-[#040C17] p-6 text-white sm:p-7 print:mt-5 print:p-5">
+            <div className="p-trust-box mt-8 bg-[#040C17] p-6 text-white sm:p-7 print:mt-5 print:p-5">
               <p className="font-mono-num text-[11px] tracking-[0.14em] text-[#7FD3E8]">
                 DEALERSHIP TRUST ANCHORS
               </p>
-              <div className="mt-5 grid grid-cols-2 gap-px bg-white/12 border border-white/12 print:mt-3">
+              <div className="p-grid-2 mt-5 grid grid-cols-2 gap-px bg-white/12 border border-white/12 print:mt-3">
                 {[
                   { label: '01', title: 'Real Team', note: 'Recognizable consultants & advisors' },
                   { label: '02', title: 'Real Handovers', note: 'Authentic delivery milestones' },
@@ -188,9 +188,9 @@ export function Section13HumanCentric() {
             </div>
           </div>
 
-          <div className="flex flex-col divide-y divide-[#D5DEE8] border-y border-[#D5DEE8] lg:col-span-7">
+          <div className="p-col-7 flex flex-col divide-y divide-[#D5DEE8] border-y border-[#D5DEE8] lg:col-span-7">
             {HUMAN_CENTRIC_FORMATS.map((fmt, idx) => (
-              <div key={fmt.title} className="flex items-start gap-5 py-5 print:py-2.5">
+              <div key={fmt.title} className="p-hc-row flex items-start gap-5 py-5 print:py-2.5">
                 <span className="font-mono-num mt-0.5 text-xs font-semibold text-[#002C5F]">
                   0{idx + 1}
                 </span>
